@@ -1,0 +1,8 @@
+# Runtime dependencies for pdf_chatbot_security_hardened.py
+streamlit>=1.40,<2
+PyMuPDF>=1.24,<2
+requests>=2.31,<3
+numpy>=1.26,<3
+
+# The test script uses Python's standard-library unittest and unittest.mock;
+# no additional test package is required.
